@@ -212,6 +212,26 @@ span.badge {
   padding: 4px 10px;
 }
 
+.note-award {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #6b4b08;
+  font-size: .82rem;
+  font-style: normal;
+  font-weight: 800;
+  background: linear-gradient(180deg, #fff3c4, #f4d77b);
+  border: 1px solid #d4a72c;
+  border-radius: 999px;
+  padding: 5px 11px;
+  box-shadow: 0 2px 5px rgba(107,75,8,.12);
+}
+.note-award::before {
+  content: "🏆";
+  font-size: .9rem;
+  line-height: 1;
+}
+
 .side-column { min-width: 0; }
 .sidebar-section { margin-bottom: 26px; }
 .compact-entry { margin-bottom: 14px; }
